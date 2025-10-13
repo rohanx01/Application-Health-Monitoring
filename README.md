@@ -56,7 +56,7 @@ A comprehensive, enterprise-grade health monitoring system for microservices arc
 
 - Place and view orders (JWT required)
 - MongoDB for orders
-- Prometheus metrics: order ops, DB ops, system
+- Prometheus metrics: order ops, DB ops, system metrics
 - `/api/v1/order`, `/api/v1/orders`, `/ping`, `/health`, `/metrics`
 
 ### Catalog Service
